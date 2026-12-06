@@ -1,9 +1,3 @@
-#=========================================================================
-# TB-attributed mortality: classification models
-# Follows the structure of Script_1_Clasif.R
-#=========================================================================
-#setwd("/home/sibile/Desktop/bioinfo/data mining/project")   # folder with the CSV and helper scripts
-
 #-----------------------------------------
 # 0. Packages
 #-----------------------------------------
@@ -16,7 +10,7 @@ source("compare_classifiers.R")
 source("test_probability_histograms.R")
 
 #-----------------------------------------
-# 1. Cleaning (same steps as initial_data_analysis.r)
+# 1. Cleaning 
 #-----------------------------------------
 data <- read.csv("TubPacientoZalingasIprotis.csv")
 
